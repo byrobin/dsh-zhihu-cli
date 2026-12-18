@@ -1,0 +1,1 @@
+{ "meta": { "title": "知乎开放平台工具", "description": "搜索知乎内容、获取热榜、向知乎直答 AI 提问、上传文档到知乎知识库并做 RAG 检索、查询 API 额度——全部通过知乎开放平台 CLI 完成。访问密钥每次调用时从 DSH 凭据库（ZHIHU_API_KEY）实时解析，轮换密钥无需改配置。", "detail": "docs/DETAIL.md" } }

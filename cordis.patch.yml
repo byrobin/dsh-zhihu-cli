@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-zhihu-cli
+      name: '@local/dsh-zhihu-cli'
+      config:
+        cliPath: ''
+        defaultKbId: ''
+        askModel: thinking
+        timeoutMs: 60000
+        uploadTimeoutMs: 300000

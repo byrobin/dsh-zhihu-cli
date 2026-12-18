@@ -1,0 +1,26 @@
+{
+  "name": "@local/dsh-zhihu-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zhihu Open Platform tools backed by zhihu-cli: search, hot list, Zhida Q&A, knowledge-base upload and RAG, quota",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
